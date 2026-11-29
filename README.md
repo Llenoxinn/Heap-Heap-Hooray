@@ -16,7 +16,7 @@ This repository covers heap fundamentals, implementations, and related algorithm
 - [`Heap-Implementation-OPTIMIZED.cpp`](Heap-Implementation-OPTIMIZED.cpp) — Expanded **1-indexed Min-Heap** implementation refactoring percolation into `heapifyUp` and `minHeapify` helpers and adding `getMin`, `extractMin`, `decreaseKey`, `isEmpty`, `getSize`, and `keyAt` *(work in progress)*.
 - [`heapSort.cpp`](heapSort.cpp) — **0-indexed Heap Sort** implementation featuring `maxheapify`, `minheapify`, and `decHeapSort` *(work in progress)*.
 - [`heaps-dont-lie/`](heaps-dont-lie/README.md) — **DSA & LeetCode Heap Playbook**: 34 Easy, Medium, and Hard heap problems with pattern recognition guides, step-by-step traces, and from-scratch C++ implementations (no globals, `const`, `static`, or `std::priority_queue`).
-- [`leetcode-heaps/`](leetcode-heaps/README.md) — **Curated LeetCode Heap Playbook**: 11 classic LeetCode Heap problems with corresponding `LC #` numbers (4 Easy, 4 Medium, 3 Hard), mirroring [`HashbyHash / hashuh`](https://github.com/Llenoxinn/HashbyHash/tree/main/hashuh) with dual Standard C++ and Pure Raw-Array C++ solutions.
+- [`leetcode-heaps/`](leetcode-heaps/README.md) — **Curated LeetCode Heap Playbook**: 20 classic LeetCode Heap problems with corresponding `LC #` numbers (6 Easy, 8 Medium, 6 Hard), mirroring [`HashbyHash / hashuh`](https://github.com/Llenoxinn/HashbyHash/tree/main/hashuh) with dual Standard C++ and Pure Raw-Array C++ solutions.
 
 ## Complexity Reference (Binary Heap)
 
