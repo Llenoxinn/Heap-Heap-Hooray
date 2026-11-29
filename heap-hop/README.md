@@ -1,4 +1,4 @@
-# LeetCode Heaps — DSA & LeetCode Heap Study Playbook
+# Heap-Hop — DSA & LeetCode Heap Study Playbook
 
 A C++ study collection of **20 classic LeetCode Heap & Priority Queue problems** (6 Easy, 8 Medium, and 6 Hard), modeled after [`HashbyHash / hashuh`](https://github.com/Llenoxinn/HashbyHash/tree/main/hashuh) to build **LeetCode pattern recognition**, **Min-Heap vs. Max-Heap** intuition, and clean from-scratch C++ implementations.
 
@@ -73,11 +73,11 @@ When reading a problem prompt, look for these triggers:
 
 ```powershell
 # Standard C++ (vector-backed custom Heap)
-g++ -std=c++17 -Wall -Wextra leetcode-heaps/easy/01-kth-largest-element-in-a-stream.cpp -o kth_stream.exe
+g++ -std=c++17 -Wall -Wextra heap-hop/easy/01-kth-largest-element-in-a-stream.cpp -o kth_stream.exe
 .\kth_stream.exe
 
 # Pure Raw-Array C++ (zero STL containers)
-g++ -std=c++17 -Wall -Wextra leetcode-heaps/easy/01-kth-largest-element-in-a-stream-array.cpp -o kth_stream_raw.exe
+g++ -std=c++17 -Wall -Wextra heap-hop/easy/01-kth-largest-element-in-a-stream-array.cpp -o kth_stream_raw.exe
 .\kth_stream_raw.exe
 ```
 
