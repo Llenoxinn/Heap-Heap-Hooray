@@ -17,6 +17,7 @@ This repository covers heap fundamentals, implementations, and related algorithm
 - [`heapSort.cpp`](heapSort.cpp) — **0-indexed Heap Sort** implementation featuring `maxheapify`, `minheapify`, and `decHeapSort` *(work in progress)*.
 - [`heaps-dont-lie/`](heaps-dont-lie/README.md) — **DSA & LeetCode Heap Playbook**: 34 Easy, Medium, and Hard heap problems with pattern recognition guides, step-by-step traces, and from-scratch C++ implementations (no globals, `const`, `static`, or `std::priority_queue`).
 - [`heap-hop/`](heap-hop/README.md) — **Heap-Hop (LeetCode Heap Playbook)**: 20 classic LeetCode Heap problems with corresponding `LC #` numbers (6 Easy, 8 Medium, 6 Hard), mirroring [`HashbyHash / hashuh`](https://github.com/Llenoxinn/HashbyHash/tree/main/hashuh) with dual Standard C++ and Pure Raw-Array C++ solutions.
+- [`cmsc123/`](cmsc123/README.md) — **CMSC 123 Long Exam Reviewer**: Structured into **Part 1 (Implementation with Twists & Constraints)**, **Part 2 (Pure-ADT Applications + Complexity Comparisons)**, and a **100-Point Mock Long Exam**.
 
 ## Complexity Reference (Binary Heap)
 
