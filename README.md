@@ -15,7 +15,7 @@ This repository covers heap fundamentals, implementations, and related algorithm
   - `display()` — Prints the current heap size and array contents.
 - [`Heap-Implementation-OPTIMIZED.cpp`](Heap-Implementation-OPTIMIZED.cpp) — Expanded **1-indexed Min-Heap** implementation refactoring percolation into `heapifyUp` and `minHeapify` helpers and adding `getMin`, `extractMin`, `decreaseKey`, `isEmpty`, `getSize`, and `keyAt` *(work in progress)*.
 - [`heapSort.cpp`](heapSort.cpp) — **0-indexed Heap Sort** implementation featuring `maxheapify`, `minheapify`, and `decHeapSort` *(work in progress)*.
-- [`heaps-dont-lie/`](heaps-dont-lie/README.md) — **DSA & LeetCode Heap Playbook**: 34 Easy, Medium, and Hard heap problems with pattern recognition guides, step-by-step traces, and from-scratch C++ implementations (no globals, `const`, `static`, or `std::priority_queue`).
+- [`heaps-dont-lie/`](heaps-dont-lie/README.md) — **DSA & LeetCode Heap Playbook**: 46 Easy, Medium, and Hard heap problems organized into per-problem folders (with dual custom Heap vs. fastest optimal & pure raw-array C++ implementations, no globals, `const`, `static`, or `std::priority_queue`), plus [`heaps-dont-lie/adt/`](heaps-dont-lie/adt/README.md) (**Black-Box Heap ADT Lab**: 8 curated LeetCode problems comparing interchangeable `BinaryHeap` vs. 4-ary `DaryHeap` backends).
 - [`heap-hop/`](heap-hop/README.md) — **Heap-Hop (LeetCode Heap Playbook)**: 20 classic LeetCode Heap problems with corresponding `LC #` numbers (6 Easy, 8 Medium, 6 Hard), mirroring [`HashbyHash / hashuh`](https://github.com/Llenoxinn/HashbyHash/tree/main/hashuh) with dual Standard C++ and Pure Raw-Array C++ solutions.
 - [`cmsc123/`](cmsc123/README.md) — **CMSC 123 Long Exam Reviewer**: Structured into **Part 1 (Implementation with Twists & Constraints)**, **Part 2 (Pure-ADT Applications + Complexity Comparisons)**, and a **100-Point Mock Long Exam**.
 
@@ -55,7 +55,7 @@ g++ -std=c++17 -Wall -Wextra Heap-Implementation.cpp -o Heap-Implementation.exe
 - [ ] Extended Min-Heap operations (`getMin`, `extractMin`, `decreaseKey`)
 - [ ] Max-Heap implementation
 - [x] Bottom-up heap construction (`heapify` in $O(n)$) & Heap Sort
-- [x] 34 DSA & LeetCode Heap Problems ([`heaps-dont-lie/`](heaps-dont-lie/README.md))
+- [x] 46 DSA & LeetCode Heap Problems ([`heaps-dont-lie/`](heaps-dont-lie/README.md)) + 8 Black-Box Heap ADT Problems ([`heaps-dont-lie/adt/`](heaps-dont-lie/adt/README.md))
 
 ## Related Repositories
 

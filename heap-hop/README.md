@@ -86,5 +86,5 @@ g++ -std=c++17 -Wall -Wextra heap-hop/easy/01-kth-largest-element-in-a-stream-ar
 ## Companion Resources
 
 - **Repository Root:** [`Heap-Heap-Hooray`](../README.md) · [`heapNotes.md`](../heapNotes.md) · [`Heap-Implementation-OPTIMIZED.cpp`](../Heap-Implementation-OPTIMIZED.cpp)
-- **Extended DSA Playbook:** [`heaps-dont-lie`](../heaps-dont-lie/README.md) — 34 classic Heap DSA problems (GeeksforGeeks + LeetCode)
+- **Extended DSA Playbook:** [`heaps-dont-lie`](../heaps-dont-lie/README.md) — 46 classic Heap DSA & LeetCode problems + 8 Black-Box ADT problems ([`adt/`](../heaps-dont-lie/adt/README.md))
 - **Sibling Playbook:** [`HashbyHash / hashuh`](https://github.com/Llenoxinn/HashbyHash/tree/main/hashuh) — 11 LeetCode Hashing problems in this exact format
