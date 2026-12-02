@@ -93,11 +93,9 @@ Initial window `[1, 3, -1]`: `lo = [1, -1]` (`top = 1`), `hi = [3]` (`top = 3`) 
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: | :---: |
 | `3` | `1` | `-3` | `0` (`-1 + 1`) | None | Pop `1` from `lo` | `lo: -1, hi: 3` | **`-1.0`** |
 | `4` | `3` | `5` | `0` (`+1 - 1`) | None | Pop `3` from `hi` | `lo: -1, hi: 5` | **`-1.0`** |
-| `5` | `-1` | `3` | `-2` (`-1 - 1`) | Move `hi.top(5)` -> `lo` | Pop `-1`? (under `5`, wait) -> `lo=[5,-1(dead),-3]`, wait: `3` went to `hi`! | `lo: 3, hi: 5` | **`3.0`** |
-| `6` | `-3` | `6` | `-2` (`-1 - 1`) | Move `hi.top(5)` -> `lo` | `lo=[5,-3(dead)], hi=[6]` | `lo: 5, hi: 6` | **`5.0`** |
-| `7` | `5` | `7` | `-2` (`-1 - 1`) | Move `hi.top(6)` -> `lo` | Pop `5` from `lo` | `lo: 6, hi: 7` | **`6.0`** |
-
-*(Wait on step `i = 5`: `in = 3 > lo.top() (-1)`, so `3` entered `hi`, making `hi = [3, 5]`! Thus `hi.top()` was `3`, which moved to `lo`, leaving `lo` with `[3, -1(dead), -3]` (`top = 3`) and `hi` with `[5]` (`top = 5`), giving median **`3.0`**!)*
+| `5` | `-1` | `3` | `-2` (`-1 - 1`) | Move `hi.top(3) -> lo` | None (`-1` buried in `lo`) | `lo: 3, hi: 5` | **`3.0`** |
+| `6` | `-3` | `6` | `-2` (`-1 - 1`) | Move `hi.top(5) -> lo` | None (`-3` buried in `lo`) | `lo: 5, hi: 6` | **`5.0`** |
+| `7` | `5` | `7` | `-2` (`-1 - 1`) | Move `hi.top(6) -> lo` | None (`5` buried in `lo`) | `lo: 6, hi: 7` | **`6.0`** |
 
 ---
 

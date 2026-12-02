@@ -98,8 +98,7 @@ Input: `3x6` grid from Example 1:
 [2, 3, 3, 2, 3, 1]
 ```
 
-Interior cells are `(1,1)=2`, `(1,2)=1`, `(1,3)=3`, `(1,4)=2`.
-The lowest perimeter wall adjacent to interior cells is height `3` (e.g., `(1,0)=3`, `(0,2)=3`, `(2,1)=3`, `(2,2)=3`, `(0,4)=3`, `(2,4)=3`), EXCEPT `(0,3)=1`? No! Look closely: `(0,3)=1` borders `(1,3)=3` (`1 < 3`, traps `0` at `(1,3)`), while `(0,1)=4, (0,2)=3, (1,0)=3, (2,1)=3, (2,2)=3, (1,3)=3` surround `(1,1)=2` and `(1,2)=1`!
+Interior cells are `(1, 1) = 2`, `(1, 2) = 1`, `(1, 3) = 3`, and `(1, 4) = 2`. Perimeter cell `(0, 3) = 1` pops first and visits `(1, 3) = 3` (trapping `0` and pushing wall height `3`), while the remaining enclosing walls of height `3` (`(1, 0)`, `(0, 4)`, etc.) then flood interior basins `(1, 1) = 2` (`+1`), `(1, 2) = 1` (`+2`), and `(1, 4) = 2` (`+1`):
 
 | Popped Lowest Wall `(h, r, c)` | Unvisited Interior Neighbor | Grid Height | Trapped Water | Pushed Wall Height |
 | :--- | :---: | :---: | :---: | :---: |
