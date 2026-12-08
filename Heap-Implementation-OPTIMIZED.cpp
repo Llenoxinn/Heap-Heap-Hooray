@@ -1,5 +1,6 @@
 #include <iostream>
 #define MAX 10
+#define EMPTY -1
 using namespace std;
 
 class Heap {
@@ -33,11 +34,11 @@ Heap::Heap() {
 }
 
 bool Heap::insert(int x) {
-    if(size<MAX-1)
-        items[++size]==x;
+    if(size<MAX-1) {
+        items[++size]=x;
         heapifyUp(size);
         return true;
-    
+    }
     return false;
 }
 
@@ -65,19 +66,19 @@ void Heap::minHeapify(int curr){
     items[curr]=x;
 }
 
-// int Heap::getMin() {
-//     if (size == 0) return EMPTY;
-//     return items[1];
-// }
+int Heap::getMin() {
+    if (size == 0) return EMPTY;
+    return items[1];
+}
 
-// int Heap::extractMin() {
-//     if (size == 0) return EMPTY;
-//     int minVal = items[1];
-//     items[1] = items[size];       // last element goes to the root
-//     size--;
-//     if (size > 0) minHeapify(1);
-//     return minVal;
-// }
+int Heap::extractMin() {
+    if (size == 0) return EMPTY;
+    int minVal = items[1];
+    items[1] = items[size];       // last element goes to the root
+    size--;
+    if (size > 0) minHeapify(1);
+    return minVal;
+}
 
 bool Heap::remove() {
     if (size == 0) return false;
